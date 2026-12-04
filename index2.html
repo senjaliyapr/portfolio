@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Paras Senjaliya – Mobile Application Developer | Android Native</title>
+    <title>Paras Senjaliya – Senior Mobile Developer</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
       rel="stylesheet"
@@ -99,8 +99,9 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        padding: 8rem 3rem 4rem;
+        padding: 7rem 3rem 4rem;
         position: relative;
+        max-width: 100%;
         overflow: hidden;
         background:
           radial-gradient(
@@ -184,8 +185,9 @@
       .hero h1 {
         font-family: "Playfair Display", serif;
         font-weight: 900;
-        font-size: clamp(3rem, 8vw, 7rem);
-        line-height: 0.95;
+        font-size: clamp(2.6rem, 6vw, 5.2rem);
+        line-height: 1.05;
+        overflow-wrap: break-word;
         letter-spacing: -0.02em;
         color: var(--ink);
         margin-bottom: 0.15em;
@@ -291,6 +293,8 @@
         justify-content: space-between;
         gap: 3rem;
         width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
       }
       .hero-left {
         flex: 1;
@@ -298,8 +302,14 @@
       }
       .hero-right {
         flex-shrink: 0;
-        width: 320px;
-        height: 320px;
+        width: 340px;
+        aspect-ratio: 1 / 1;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 1;
         border-radius: 50%;
         overflow: hidden;
         border: 4px solid rgba(26, 106, 255, 0.15);
@@ -309,7 +319,8 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: center 15%;
+        object-position: 50% 25%;
+        display: block;
       }
       .hero-avatar-fallback {
         width: 100%;
@@ -349,8 +360,7 @@
           align-items: flex-start;
         }
         .hero-right {
-          width: 200px;
-          height: 200px;
+          width: 220px;
           align-self: center;
         }
       }
@@ -899,14 +909,15 @@
     <section class="hero">
       <div class="hero-inner">
         <div class="hero-left">
-          <div class="hero-tag">Open to Mobile Application Developer | Android Native</div>
+          <div class="hero-tag">Open to Android & React Native roles</div>
           <h1>Paras<br /><span class="accent">Senjaliya</span></h1>
           <p class="hero-sub">
-            Mobile Application Developer specializing in Android Native — 7 years delivering high-performance, scalable apps and coordinating end-to-end Agile project delivery. Based in Ahmedabad, India · Available immediately.
+            Senior Mobile Developer specializing in Android & React Native —
+            building high-performance, scalable apps for 8+ years. Based in Ahmedabad, India · Available immediately.
           </p>
           <div class="hero-meta">
             <div class="hero-stat">
-              <strong>7</strong>
+              <strong>8+</strong>
               <span>Years Experience</span>
             </div>
             <div class="hero-stat-div"></div>
@@ -924,7 +935,7 @@
             <a href="#experience" class="btn btn-primary">View My Work ↓</a>
             <a href="#contact" class="btn btn-outline">Get In Touch</a>
             <a
-              href="https://senjaliyapr.github.io/portfolio/Paras_Resume.pdf"
+              href="https://senjaliyapr.github.io/portfolio/CV_Paras_Senjaliya.pdf"
               download="Paras_Senjaliya_Resume.pdf"
               class="btn btn-resume"
               >⬇ Resume</a
@@ -977,6 +988,24 @@
             <span class="tag">Kotlin</span><span class="tag">Java</span>
             <span class="tag">Jetpack Compose</span
             ><span class="tag">MVVM</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <div
+            class="skill-card-icon"
+            style="background: rgba(0, 180, 114, 0.1)"
+          >
+            ⚛️
+          </div>
+          <h3>React Native</h3>
+          <p>
+            Cross-platform mobile apps with shared codebases, Redux state
+            management, and native integrations.
+          </p>
+          <div class="skill-tags">
+            <span class="tag">React Native</span
+            ><span class="tag">JavaScript</span><span class="tag">Redux</span>
           </div>
         </div>
 
@@ -1052,24 +1081,6 @@
             ><span class="tag">CI/CD</span><span class="tag">Gradle</span>
           </div>
         </div>
-
-
-        <div class="skill-card fade-up">
-          <div
-            class="skill-card-icon"
-            style="background: rgba(108, 43, 217, 0.1)"
-          >
-            📡
-          </div>
-          <h3>IoT & Device Integration</h3>
-          <p>
-            Integration with Bluetooth Beacons and smart devices including locks and cameras for enterprise and consumer applications.
-          </p>
-          <div class="skill-tags">
-            <span class="tag">Bluetooth Beacons</span><span class="tag">Smart Devices</span
-            ><span class="tag">IoT</span>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -1078,7 +1089,7 @@
       <div class="section-label">Career Journey</div>
       <h2 class="section-title">Work Experience</h2>
       <p class="section-desc">
-        7 years building production-grade mobile applications across diverse
+        8+ years building production-grade mobile applications across diverse
         industries and team sizes.
       </p>
 
@@ -1086,25 +1097,27 @@
         <div class="exp-item fade-up">
           <div class="exp-dot"></div>
           <div class="exp-body">
-            <div class="exp-tenure">3 Years 2 Months · Current</div>
-            <div class="exp-title">Senior Mobile Application Developer</div>
+            <div class="exp-tenure">3+ Years · Current</div>
+            <div class="exp-title">Team Lead & Senior Android Developer</div>
             <div class="exp-company">Nimblechapps · Ahmedabad, India</div>
             <div class="exp-project">
               <h4>🗨️ Xpress – Chat & Communication Platform</h4>
               <ul>
                 <li>
-                  Coordinated end-to-end delivery aligning product, engineering, and QA teams; led Agile/Scrum ceremonies — sprint planning, stand-ups, and backlog grooming across 5+ concurrent product builds.
+                  Led development of a real-time messaging platform supporting
+                  chat, audio/video calls, and media sharing (similar to
+                  WhatsApp).
                 </li>
                 <li>
-                  Acted as primary stakeholder contact, gathering requirements and managing change requests; tracked timelines using Asana and Basecamp, proactively flagging risks to leadership.
-                </li>
-                <li>
-                  Built and scaled features including real-time messaging, translation, and AI-based enhancements using Sendbird, Socket.IO, and Firebase; mentored and onboarded team members through code reviews.
+                  Built and scaled features including real-time messaging,
+                  translation, and AI-based enhancements using Sendbird and
+                  third-party integrations.
                 </li>
               </ul>
             </div>
             <p class="exp-apps">
-              Other apps delivered — Android: Ramblers, Flex Food, ChurchTime, SundayWorship, Warmth Matters
+              Other apps delivered — Android: Ramblers, Flex Food · React
+              Native: ChurchTime, SundayWorship, Warmth Matters
             </p>
           </div>
         </div>
@@ -1112,7 +1125,7 @@
         <div class="exp-item fade-up">
           <div class="exp-dot"></div>
           <div class="exp-body">
-            <div class="exp-tenure">1 Year 5 Months</div>
+            <div class="exp-tenure">1 Year 9 Months</div>
             <div class="exp-title">Senior Android Developer</div>
             <div class="exp-company">
               Intricare Technologies · Ahmedabad, India
@@ -1141,8 +1154,8 @@
         <div class="exp-item fade-up">
           <div class="exp-dot"></div>
           <div class="exp-body">
-            <div class="exp-tenure">2 Years 2 Months</div>
-            <div class="exp-title">Android Developer </div>
+            <div class="exp-tenure">2.5 Years</div>
+            <div class="exp-title">Android Developer</div>
             <div class="exp-company">IGEX Solutions · Ahmedabad, India</div>
             <div class="exp-project">
               <h4>🗺️ Grapevine Treasure Hunt</h4>
@@ -1263,14 +1276,13 @@
           <div class="project-card-body">
             <h3>ChurchTime – Worship App</h3>
             <p>
-              Native community worship scheduling app with media streaming
+              React Native community worship scheduling app with media streaming
               and congregation management features.
             </p>
           </div>
           <div class="project-card-footer">
-            <span class="tag">Android Native</span>
-            <span class="tag">Kotlin</span
-            ><span class="tag">Live Data</span>
+            <span class="tag">React Native</span><span class="tag">Redux</span
+            ><span class="tag">JavaScript</span>
             <a
               href="https://play.google.com/store/apps/details?id=com.hymnsam.churchtimes"
               target="_blank"
@@ -1296,14 +1308,13 @@
           <div class="project-card-body">
             <h3>Sunday Worship – Devotional App</h3>
             <p>
-              Native devotional community app for daily worship, prayer,
+              React Native devotional community app for daily worship, prayer,
               and spiritual community engagement.
             </p>
           </div>
           <div class="project-card-footer">
-            <span class="tag">Kotlin</span>
-            <span class="tag">Firabase</span>
-            <span class="tag">Java</span>
+            <span class="tag">React Native</span><span class="tag">Redux</span
+            ><span class="tag">JavaScript</span>
             <a
               href="https://play.google.com/store/apps/details?id=com.aimermedia.sundayworship"
               target="_blank"
@@ -1348,25 +1359,6 @@
               </svg>
               Play Store
             </a>
-          </div>
-        </div>
-
-        <div class="project-card fade-up">
-          <div
-            class="project-card-top"
-            style="background: linear-gradient(135deg, #fde8f0, #f9c4d8)"
-          >
-            🤝
-          </div>
-          <div class="project-card-body">
-            <h3>Warmth Matters</h3>
-            <p>
-              Native community app with local database, offline-first data storage, and a focus on social impact and community engagement.
-            </p>
-          </div>
-          <div class="project-card-footer">
-            <span class="tag">Live Database</span><span class="tag">Local Database</span
-            ><span class="tag">API</span>
           </div>
         </div>
 
@@ -1420,7 +1412,7 @@
             I've worked across product-based and enterprise environments —
             leading teams, architecting systems, and taking full ownership from
             design to deployment. My work has spanned real-time communication,
-            audio streaming, IoT, location services, and e-commerce. I have successfully published and managed apps on both the Google Play Store and Apple App Store.
+            audio streaming, IoT, location services, and e-commerce.
           </p>
           <p>
             I believe in building software that's not just functional, but fast,
@@ -1458,7 +1450,7 @@
             >
               Gujarat Technological University (GTU)
             </p>
-            <span class="edu-badge">SPI: 7.5</span>
+            <span class="edu-badge">SPI: 7.2</span>
           </div>
           <div class="edu-card" style="background: rgba(26, 106, 255, 0.04)">
             <h4>Tools & Workflow</h4>
@@ -1494,7 +1486,7 @@
       <div class="section-label">Let's Connect</div>
       <h2 class="section-title">Open to Opportunities</h2>
       <p class="section-desc">
-        Looking for senior mobile developer roles in Android Native.
+        Looking for senior mobile developer roles in Android or React Native.
         Let's build something great together.
       </p>
       <div class="contact-links">
